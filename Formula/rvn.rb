@@ -5,21 +5,21 @@
 class Rvn < Formula
   desc "Plain markdown notes with custom schemas and annotations for querying"
   homepage "https://github.com/aidanlsb/raven"
-  version "0.3.0"
+  version "0.3.1"
   license "MIT"
 
   on_macos do
     if Hardware::CPU.intel?
-      url "https://github.com/aidanlsb/raven/releases/download/v0.3.0/raven_0.3.0_darwin_x86_64.tar.gz"
-      sha256 "0a18c181d1184cbc2e705f45c4c5f080df6c10bae92760c063885937c9ef7edc"
+      url "https://github.com/aidanlsb/raven/releases/download/v0.3.1/raven_0.3.1_darwin_x86_64.tar.gz"
+      sha256 "20156417217535d1dcf25385c69e0d011a95cd7007659d8d405a0805a39ecd13"
 
       def install
         bin.install "rvn"
       end
     end
     if Hardware::CPU.arm?
-      url "https://github.com/aidanlsb/raven/releases/download/v0.3.0/raven_0.3.0_darwin_arm64.tar.gz"
-      sha256 "5b0cdd2dcf412ee82fb36bd5180a46ad5994084a98fb56bf0af0797463042309"
+      url "https://github.com/aidanlsb/raven/releases/download/v0.3.1/raven_0.3.1_darwin_arm64.tar.gz"
+      sha256 "791faa738f9d33b58d065458f4fb43234fde76acc80ca659d16b9efb8b5d91a3"
 
       def install
         bin.install "rvn"
@@ -29,15 +29,15 @@ class Rvn < Formula
 
   on_linux do
     if Hardware::CPU.intel? and Hardware::CPU.is_64_bit?
-      url "https://github.com/aidanlsb/raven/releases/download/v0.3.0/raven_0.3.0_linux_x86_64.tar.gz"
-      sha256 "0a65823b5813180e08d7818de883035bbcb601e60e556d1cbfe79fdb3a9e0186"
+      url "https://github.com/aidanlsb/raven/releases/download/v0.3.1/raven_0.3.1_linux_x86_64.tar.gz"
+      sha256 "ada1a7041a3cd2f7789ab115983c29500f73a0f0a926e4bce49aeecbc7b6fe7a"
       def install
         bin.install "rvn"
       end
     end
     if Hardware::CPU.arm? and Hardware::CPU.is_64_bit?
-      url "https://github.com/aidanlsb/raven/releases/download/v0.3.0/raven_0.3.0_linux_arm64.tar.gz"
-      sha256 "537d305d9ae96b1772ae39901c9d1b34659cd38d6070137c3df27eda884f8e79"
+      url "https://github.com/aidanlsb/raven/releases/download/v0.3.1/raven_0.3.1_linux_arm64.tar.gz"
+      sha256 "c468f12cb52edc2714fd6ed184f69b7242f489a4d02e0825eb571766bfa5fdf2"
       def install
         bin.install "rvn"
       end
